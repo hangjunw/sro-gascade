@@ -17,7 +17,6 @@ Code and sample data release for the manuscript *"SRO–GASCADE for Chamber-Base
 
 The repository includes **12 representative sample curves** covering all eight experimental groups (G01–G08), all three partition roles, both termite species, three blank controls and initial loads of 0–900 termites. The complete set of 89 sensor series and the full curve-level table are **not** part of this release; they are available from the corresponding author, **Hangjun Wang (whj@zafu.edu.cn)**, upon reasonable request, subject to the collaborating institution's data-sharing procedures.
 
-The historical `label_tier` field (`nominal` / `rounded` / `exact`) has been removed from this release: it is not used in the manuscript, figures, tables or calculations. All counts in `data/curves.csv` are manual termite counts (`n_count`).
 
 ## Quick start
 
