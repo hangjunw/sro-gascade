@@ -1,0 +1,70 @@
+{
+  "name": "termite_gas_early_horizon_dataset_sample",
+  "version": "1.1.0-sample",
+  "description": "Representative sample of the 89-curve sealed-chamber CO2/CH4/temperature/RH dataset. The complete dataset is available from the corresponding author upon reasonable request.",
+  "n_curves": 12,
+  "n_series_files": 12,
+  "full_dataset_n_curves": 89,
+  "metadata_file": "curves.csv",
+  "metadata_columns": [
+    "curve_id",
+    "group_id",
+    "n_count",
+    "is_control",
+    "species",
+    "duration_min"
+  ],
+  "series_directory": "series",
+  "series_columns": [
+    "t_min",
+    "co2_ppm",
+    "temp_c",
+    "hum_rh",
+    "ch4_ppm"
+  ],
+  "series_file_naming": "<curve_id>.csv",
+  "curve_id_scheme": "TGSD_Gxx_Rxx",
+  "group_counts": {
+    "G01": 2,
+    "G02": 2,
+    "G03": 1,
+    "G04": 2,
+    "G05": 1,
+    "G06": 1,
+    "G07": 1,
+    "G08": 2
+  },
+  "channel_units": {
+    "t_min": "min",
+    "co2_ppm": "ppm",
+    "temp_c": "degC",
+    "hum_rh": "percent RH",
+    "ch4_ppm": "ppm"
+  },
+  "species_counts": {
+    "Coptotermes formosanus": 10,
+    "Reticulitermes flaviceps": 2
+  },
+  "split_counts_of_sample": {
+    "train": 5,
+    "val": 4,
+    "test": 3
+  },
+  "files": {
+    "curves.csv": "b7d0e9b5bf2a73815f04d55b7ba0831d831a7a5fc1d4d45a37dfa10d7fd22c4e",
+    "series": {
+      "TGSD_G01_R01.csv": "f029f61f5b63232cdd50321b722ade2d89d5128a12a3b73c8962996a3da65d79",
+      "TGSD_G01_R45.csv": "ea523f3922f5f14be4bf9eff46cdf4241ad27b714c7f977c94f8b74437f50d4f",
+      "TGSD_G02_R04.csv": "4a34a1e088b9d7ddf039a7661a7bc752f434ae97223a84a3be8c2d3aac3bd6e6",
+      "TGSD_G02_R06.csv": "9a06069b313be4d543c3b5ee04a5849356d57c219ae97826afff3ab5b4eefe04",
+      "TGSD_G03_R02.csv": "b6ca6c58e1ef3f961a4a507e0c563b211f395c3ed8feef694fcc4c24c54f7c0b",
+      "TGSD_G04_R03.csv": "92175615a64ee472272dadacfe54c87eb9fc09df875be0af6c02bda49a74d6f5",
+      "TGSD_G04_R04.csv": "bb88d97240362c3f09e17111f0617d7599f2806b9d710eaf99bc76d68412a46f",
+      "TGSD_G05_R01.csv": "c70a7960fd7e50b7790310b6fb8d2763ea0374ce2686dc09797c60915d42a14c",
+      "TGSD_G06_R02.csv": "078c0333bb3d92aa33ab72d00434f51ff4ef11e40336f881a5073563ad5c0f00",
+      "TGSD_G07_R01.csv": "de4205ab43e95124a08bbfa628a7e793919c94f9ba68f248ac5a75fab9deae80",
+      "TGSD_G08_R01.csv": "80eb5b8e4589f4297e5bd8dd87ef128951dbb9b04a44a28993db7f05eb8aa99c",
+      "TGSD_G08_R06.csv": "2ec030a797ed8817ff6fb8fa2d8149777a7ec0f003412623bcb62bdf9db4f6dc"
+    }
+  }
+}

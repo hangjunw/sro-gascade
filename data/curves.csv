@@ -1,0 +1,13 @@
+﻿curve_id,group_id,n_count,is_control,species,duration_min
+TGSD_G01_R01,G01,50,0,Coptotermes formosanus,2968
+TGSD_G01_R45,G01,900,0,Coptotermes formosanus,2988
+TGSD_G02_R04,G02,450,0,Coptotermes formosanus,2803
+TGSD_G02_R06,G02,0,1,Coptotermes formosanus,2803
+TGSD_G03_R02,G03,600,0,Coptotermes formosanus,5754
+TGSD_G04_R03,G04,310,0,Coptotermes formosanus,3063
+TGSD_G04_R04,G04,0,1,Coptotermes formosanus,3063
+TGSD_G05_R01,G05,105,0,Coptotermes formosanus,2839
+TGSD_G06_R02,G06,461,0,Coptotermes formosanus,2904
+TGSD_G07_R01,G07,190,0,Coptotermes formosanus,2836
+TGSD_G08_R01,G08,0,1,Reticulitermes flaviceps,2892
+TGSD_G08_R06,G08,497,0,Reticulitermes flaviceps,2891

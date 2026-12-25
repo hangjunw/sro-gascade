@@ -1,0 +1,15 @@
+{
+  "horizons": [480, 120, 240, 720, 1440],
+  "seeds": [2024, 2025, 2026],
+  "group_seeds": [2040, 2041, 2042],
+  "epochs": 60,
+  "batch": 256,
+  "patience": 8,
+  "lr": 0.001,
+  "hidden": 128,
+  "main": ["A", "DP", "Own48", "XGBAll", "XGBCO2CH4", "CO2", "BlankOrigin"],
+  "ablation_480": ["Own44", "Uniform", "Full", "Random", "NoGate", "DirectGate",
+                   "RegOnly", "OrdOnly", "CO2Only", "CO2CH4", "CO2ENV"],
+  "sensitivity_480": ["A", "DP", "Own48"],
+  "groups_480": ["G03", "G04", "G05", "G06", "G08"]
+}
