@@ -29,4 +29,4 @@ Internal tensor channel order is `co2_ppm, temp_c, hum_rh, ch4_ppm`. Zero values
 
 ## `dataset_manifest.json`
 
-SHA-256 digests, column definitions and sample counts for `curves.csv` and `series/*.csv`. The historical `label_tier` column and the legacy curve-identifier mapping are intentionally excluded from this release.
+SHA-256 digests, column definitions and sample counts for `curves.csv` and `series/*.csv`. 
