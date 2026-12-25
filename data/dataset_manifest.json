@@ -2,8 +2,8 @@
   "name": "termite_gas_early_horizon_dataset_sample",
   "version": "1.1.0-sample",
   "description": "Representative sample of the 89-curve sealed-chamber CO2/CH4/temperature/RH dataset. The complete dataset is available from the corresponding author upon reasonable request.",
-  "n_curves": 12,
-  "n_series_files": 12,
+  "n_curves": 11,
+  "n_series_files": 11,
   "full_dataset_n_curves": 89,
   "metadata_file": "curves.csv",
   "metadata_columns": [
@@ -25,7 +25,7 @@
   "series_file_naming": "<curve_id>.csv",
   "curve_id_scheme": "TGSD_Gxx_Rxx",
   "group_counts": {
-    "G01": 2,
+    "G01": 1,
     "G02": 2,
     "G03": 1,
     "G04": 2,
@@ -42,19 +42,18 @@
     "ch4_ppm": "ppm"
   },
   "species_counts": {
-    "Coptotermes formosanus": 10,
+    "Coptotermes formosanus": 9,
     "Reticulitermes flaviceps": 2
   },
   "split_counts_of_sample": {
-    "train": 5,
+    "train": 4,
     "val": 4,
     "test": 3
   },
   "files": {
-    "curves.csv": "b7d0e9b5bf2a73815f04d55b7ba0831d831a7a5fc1d4d45a37dfa10d7fd22c4e",
+    "curves.csv": "0b7f6f1e0fe555350e40c6e28e7a5c886532223e5c9c2308201f447fd39a7fb2",
     "series": {
       "TGSD_G01_R01.csv": "f029f61f5b63232cdd50321b722ade2d89d5128a12a3b73c8962996a3da65d79",
-      "TGSD_G01_R45.csv": "ea523f3922f5f14be4bf9eff46cdf4241ad27b714c7f977c94f8b74437f50d4f",
       "TGSD_G02_R04.csv": "4a34a1e088b9d7ddf039a7661a7bc752f434ae97223a84a3be8c2d3aac3bd6e6",
       "TGSD_G02_R06.csv": "9a06069b313be4d543c3b5ee04a5849356d57c219ae97826afff3ab5b4eefe04",
       "TGSD_G03_R02.csv": "b6ca6c58e1ef3f961a4a507e0c563b211f395c3ed8feef694fcc4c24c54f7c0b",

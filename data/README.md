@@ -1,6 +1,6 @@
 # Released sample data
 
-This directory contains **12 representative curves** selected from the 89-curve study dataset. The complete dataset is available from the corresponding author (Hangjun Wang, whj@zafu.edu.cn) upon reasonable request.
+This directory contains **11 representative curves** selected from the 89-curve study dataset. The complete dataset is available from the corresponding author (Hangjun Wang, whj@zafu.edu.cn) upon reasonable request.
 
 ## `curves.csv`
 
@@ -29,4 +29,4 @@ Internal tensor channel order is `co2_ppm, temp_c, hum_rh, ch4_ppm`. Zero values
 
 ## `dataset_manifest.json`
 
-SHA-256 digests, column definitions and sample counts for `curves.csv` and `series/*.csv`. 
+SHA-256 digests, column definitions and sample counts for `curves.csv` and `series/*.csv`.
